@@ -1,0 +1,12 @@
+.git
+.gitignore
+
+README.md
+
+docs/
+
+results/
+
+*.csv
+
+*.log
