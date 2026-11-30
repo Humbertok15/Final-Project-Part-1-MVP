@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  benchmark:
+    build: .
+    container_name: cache-performance-analysis
+    restart: unless-stopped
+    command: ./benchmark
