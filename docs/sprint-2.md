@@ -1,82 +1,91 @@
-# Sprint 2 - CI/CD Automation
-
-## Project
-Cache Performance Analysis in C
+# Sprint 2 - CI/CD and Deployment
 
 ## Sprint Goal
-Implement automated testing and continuous
-integration and deployment using GitHub Actions
-and Google Cloud Platform.
+Improve the development workflow by using GitHub
+branches, pull requests, automated testing, Docker,
+and Google Cloud deployment.
 
-## Sprint Objectives
+## User Story 1: Feature Branch Development
 
-1. Configure GitHub Actions.
-2. Automate C benchmark compilation checks.
-3. Verify Docker image builds.
-4. Prepare Google Cloud deployment.
-5. Configure deployment secrets.
-6. Test the application after deployment.
+As a developer, I want to use feature branches
+so that I can develop new functionality without
+directly changing the main branch.
 
-## User Stories
+Tasks:
+- Create feature branches.
+- Develop features separately.
+- Commit changes with descriptive messages.
+- Create pull requests.
+- Review and merge changes into main.
 
-### Story 1: Automated Testing
+## User Story 2: Automated Testing and Builds
+
 As a developer, I want automated checks to run
-whenever code changes so that errors can be
-identified early.
+when code changes so that I can identify problems
+before merging changes.
 
 Tasks:
-- Create CI workflow.
-- Configure GCC.
-- Compile benchmark source files.
-- Verify executable creation.
-- Test Docker image build.
+- Configure GitHub Actions.
+- Automate C compilation.
+- Verify benchmark executable.
+- Build Docker image automatically.
+- Fix any workflow errors.
 
-### Story 2: GitHub Actions
-As a developer, I want GitHub Actions to automate
-the testing process so that I do not need to
-run every check manually.
+## User Story 3: Docker Implementation
+
+As a developer, I want my application to run
+inside Docker so that it can work in a consistent
+environment.
 
 Tasks:
-- Create workflow configuration.
-- Configure push triggers.
-- Configure pull request triggers.
-- Verify workflow results.
+- Review Dockerfile.
+- Build Docker image.
+- Run Docker container.
+- Test benchmark functionality.
+- Document Docker commands.
+- Capture screenshots as evidence.
 
-### Story 3: Google Cloud Deployment
-As a developer, I want to deploy the application
+## User Story 4: Google Cloud Deployment
+
+As a developer, I want to deploy my application
 to Google Cloud so users can access it online.
 
 Tasks:
-- Configure Google Cloud project.
-- Configure service account credentials.
-- Prepare production Docker image.
-- Configure Cloud Run.
-- Test deployed application.
+- Create Google Cloud project.
+- Configure deployment environment.
+- Prepare production application.
+- Attempt Google Cloud deployment.
+- Document deployment results.
+- Fix deployment errors if possible.
 
 ## Sprint Review
 
-Completed work:
-[Update after implementation]
+Completed features:
+[Update with actual completed work]
 
-Testing results:
-[Add GitHub Actions results]
+GitHub Actions:
+[Add workflow evidence]
 
-Deployment URL:
-[Insert working Google Cloud URL]
+Docker:
+[Add successful Docker build and run evidence]
 
-Remaining issues:
-[Document unresolved issues]
+Google Cloud:
+[Add deployment URL or document failed attempt]
+
+Pull Requests:
+[Add links to completed pull requests]
 
 ## Sprint Retrospective
 
 ### What Went Well?
-[Describe successful parts of the sprint.]
+[Describe successful implementation.]
 
 ### What Could Be Improved?
-[Describe technical problems or delays.]
+[Describe problems encountered.]
 
-### What Will We Do Differently?
-[Describe improvements for the next sprint.]
+### What Did I Learn?
+[Explain what you learned about CI/CD,
+Docker, branches, and cloud deployment.]
 
 ## Sprint Status
 [In Progress / Completed]
