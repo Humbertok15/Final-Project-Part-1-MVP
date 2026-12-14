@@ -1,89 +1,86 @@
-# Sprint 3 - Final Development and Improvements
-
-## Project
-Cache Performance Analysis in C
+# Sprint 3 - Final Development
 
 ## Sprint Goal
-Improve the application, fix bugs, polish the
-interface, and prepare the project for final
-presentation.
+Complete the benchmark dashboard, improve the
+application, resolve bugs, and prepare the final
+project for presentation.
 
-## User Stories
+## User Story 1: Complete Dashboard
 
-### Story 1: Improve React Dashboard
-As a user, I want a clean and organized dashboard
-so that I can understand benchmark results easily.
+As a user, I want a dashboard that displays
+benchmark results clearly so that I can compare
+array and linked-list performance.
 
 Tasks:
-- Improve dashboard layout.
+- Complete React dashboard.
+- Display benchmark results.
+- Improve charts and comparisons.
 - Improve navigation.
-- Improve responsive design.
-- Improve benchmark result presentation.
+- Make dashboard responsive.
 
-### Story 2: Improve Benchmark Results
-As a user, I want clear performance comparisons
-so that I can understand the difference between
-arrays and linked lists.
+## User Story 2: Improve Benchmark Functionality
 
-Tasks:
-- Review benchmark calculations.
-- Verify execution time measurements.
-- Improve result organization.
-- Check different dataset sizes.
-
-### Story 3: Debug and Improve Reliability
-As a developer, I want to resolve application
-bugs so that the project works reliably.
+As a user, I want accurate benchmark results
+so that I can understand the performance
+differences between data structures.
 
 Tasks:
-- Review C benchmark functionality.
-- Test backend API.
-- Test frontend functionality.
-- Fix identified bugs.
-- Verify Docker configuration.
+- Test array benchmarks.
+- Test linked-list benchmarks.
+- Verify execution time calculations.
+- Test different input sizes.
+- Fix incorrect results.
 
-### Story 4: Final Testing
-As a developer, I want to verify all application
-components before final submission.
+## User Story 3: Fix Application Bugs
+
+As a developer, I want to resolve remaining
+bugs so that the application works reliably.
 
 Tasks:
-- Run automated tests.
-- Verify GitHub Actions.
-- Test deployment.
-- Check application functionality.
+- Test frontend.
+- Test backend.
+- Test benchmark execution.
+- Review Docker functionality.
+- Fix identified issues.
 
-### Story 5: Final Documentation
+## User Story 4: Final Documentation
+
 As a developer, I want complete documentation
-so that other developers can understand
-and run the project.
+so other developers can understand the project.
 
 Tasks:
 - Update README.
-- Update installation instructions.
-- Document technologies.
-- Add deployment information.
-- Update Jira and Confluence.
+- Add installation instructions.
+- Explain technologies used.
+- Add Docker instructions.
+- Document GitHub Actions.
+- Include Google Cloud deployment results.
+- Add screenshots.
 
 ## Sprint Review
 
-Features completed:
-[Describe completed improvements.]
+Dashboard:
+[Document completed functionality]
 
-Bugs resolved:
-[List bugs fixed.]
+Benchmark testing:
+[Document test results]
 
-Final application URL:
-[Insert deployed URL.]
+Docker:
+[Document final results]
+
+Deployment:
+[Add Google Cloud URL or deployment status]
 
 ## Sprint Retrospective
 
 ### What Went Well?
-[Describe successful improvements.]
+[Describe completed improvements.]
 
 ### What Could Be Improved?
 [Describe remaining challenges.]
 
 ### Lessons Learned
-[Describe what you learned.]
+[Explain what you learned.]
+
 ## Sprint Status
 [In Progress / Completed]
